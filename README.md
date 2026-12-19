@@ -1,23 +1,23 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="zeroBuilder: heyy Iam Zero from the beginning.
-i code sometimes😒
-Currently cooking up Meemaw’s recipe. Cinematic title card: a black hole whose accretion disk is drawn from 44 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="zeroBuilder: Hey Iam Zero from the beginning , i code sometimes😒Currently cooking up Meemaw’s recipes. Cinematic title card: a black hole whose accretion disk is drawn from 44 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>zeroBuilder</b> · heyy Iam Zero from the beginning.
-i code sometimes😒
-Currently cooking up Meemaw’s recipe</p>
+<p align="center"><b>zeroBuilder</b> · Hey Iam Zero from the beginning , i code sometimes😒Currently cooking up Meemaw’s recipes.</p>
 <p align="center"><a href="mailto:gamerid4664@gmail.com"><img src="./assets/links/email.svg" alt="gamerid4664@gmail.com" height="28"></a></p>
+
+> **Mission brief.** Trying to be an Multicell Organism , Working with untouchable things 01👩‍💻[Systems, Software , Hardware [touchable] , Protocols]  , changing perspective according to viewport ,  at end of the day i lift weight💪 and  love with Automobiles.
+>
+> **Current objective.** for now working myself [01]
 
 #### Telemetry
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 44 contributions in the last 12 months, 19 active days, longest streak 3 days, 12 stars, 1 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for VQA under Supervision: 1 years on GitHub, 44 contributions in the last 12 months, 19 active days, longest streak 3 days, 12 stars, 1 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,18 +35,18 @@ Currently cooking up Meemaw’s recipe</p>
 
 #### Flight log
 
-- `MSN-01` **[ScoreBoard](https://github.com/gamerid4664-alt/ScoreBoard)** · it shows the game score  
-  <sub>CSS · ★ 2</sub>
-- `MSN-02` **[Counter-App](https://github.com/gamerid4664-alt/Counter-App)** · A simple and interactive people counter app built with HTML, CSS, and JavaScript. It allows users to increment, decrement, save previous counts, and reset the counter.  
-  <sub>CSS · ★ 2</sub>
-- `MSN-03` **[ask_X](https://github.com/gamerid4664-alt/ask_X)**  
+- `MSN-01` **[ask_X](https://github.com/gamerid4664-alt/ask_X)**  
   <sub>CSS · ★ 1</sub>
-- `MSN-04` **[SimpleStock-Ticker](https://github.com/gamerid4664-alt/SimpleStock-Ticker)** · The project simulates live stock price updates using a fake API and visually indicates whether the stock price is going up 📈, down 📉, or staying neutral ➡️.  
+- `MSN-02` **[Lead-Tracker](https://github.com/gamerid4664-alt/Lead-Tracker)**  
   <sub>CSS · ★ 1</sub>
+- `MSN-03` **[StockTicker2](https://github.com/gamerid4664-alt/StockTicker2)**  
+  <sub>JavaScript</sub>
+- `MSN-04` **[SkyCast](https://github.com/gamerid4664-alt/SkyCast)**  
+  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+  <img alt="End of transmission. End of transmission." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
