@@ -40,9 +40,9 @@
 
 - **Arc 1 · [ask_X](https://github.com/gamerid4664-alt/ask_X)**  
   <sub>CSS · ★ 1</sub>
-- **Arc 2 · [Lead-Tracker](https://github.com/gamerid4664-alt/Lead-Tracker)**  
+- **Arc 2 · [FinSight](https://github.com/gamerid4664-alt/FinSight)**  
   <sub>CSS · ★ 1</sub>
-- **Arc 3 · [StockTicker2](https://github.com/gamerid4664-alt/StockTicker2)**  
+- **Arc 3 · [EcoCycle](https://github.com/gamerid4664-alt/EcoCycle)**  
   <sub>JavaScript</sub>
 - **Arc 4 · [SkyCast](https://github.com/gamerid4664-alt/SkyCast)**  
   <sub>JavaScript</sub>
